@@ -1,0 +1,36 @@
+---
+title: V
+date: 2027-01-02 02:20:00 +0100
+categories: [Videojuegos, Android, Cartas, Narrativa]
+tags: [v, cartas, misterio, puzles, narrativa]     # TAG names should always be lowercase
+thumbnail: /assets/img/V/banner.png
+carousels:
+  - images:
+    - video: H1zsJxaxjt4
+    - image: /assets/img/V/banner.png
+    - image: /assets/img/V/1.png
+    - image: /assets/img/V/2.png
+    - image: /assets/img/V/3.png
+    - image: /assets/img/V/4.png
+    - image: /assets/img/V/5.png
+    - image: /assets/img/V/6.png
+    - image: /assets/img/V/7.png
+    - image: /assets/img/V/8.png
+---
+Tras ser despedido de tu trabajo de cartero, te llevas por error una caja con correspondencias sin entregar. En lugar de devolverlas, decides responderlas haciéndote pasar por sus destinatarios.
+
+Mientras esperas cada respuesta, juegas a **V**: un juego de cartas y lógica donde sumar múltiplos de 5 te hace ganar la partida.
+
+**Características principales:**
+
+- Estética artesanal de plastilina.
+- Cinco historias de misterio contadas a través de correspondencias.
+- Jugabilidad estratégica: suma múltiplos de 5, adáptate a reglas cambiantes y desbloquea recompensas únicas.
+- Tus respuestas importan: cada error y acierto cambiará el devenir de la historia.
+- Un jugador, sin conexión y sin anuncios.
+
+Próximamente disponible en Google Play:
+
+[Google Play - V](https://play.google.com/store/apps/details?id=com.silvicgames.v "V"){:target="_blank"}
+
+{% include carousel.html height="60" unit="%" number="1" %}
